@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-02T18:12:15.371719Z",
+  "_captured_run_id": "r_552d3ab39abd44169a6a61725672eb79",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.DESIGN_FOR_CHART created, with 10 rows and 7 columns.",
+    "NOTE: The data set WORK.WORKDAY has 10 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

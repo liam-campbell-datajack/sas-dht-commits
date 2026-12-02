@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bivariate_clock_prep",
+  "source_file": "bivariate-clock/bivariate-clock.sas",
+  "source_blob_sha": "59405a0884c9f7d84ab7d8b8d9a3d78df7581cb7",
+  "source_commit": "24d15a947d2ea0fdcb2ba9439d1ace7d2e8827c0",
+  "notes": "Lines 1-93 of bivariate-clock.sas: the inline hourly metrics table, the percentile PROC UNIVARIATE steps, the color-coding PROC SQL and the WORKDAY filter, unmodified."
+}
